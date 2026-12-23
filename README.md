@@ -160,7 +160,7 @@ pipeline {
     stages {
         stage('pull') {
             steps {
-                git branch: 'main', url: 'https://github.com/Rohit-1920/EasyCRUD-Updated.git'
+                git branch: 'main', url: 'https://github.com/pratiksonone619-art/EasyCRUD'
             }
         }
         stage('build') {
